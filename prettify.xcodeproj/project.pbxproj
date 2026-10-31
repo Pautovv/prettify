@@ -1,0 +1,941 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		18D2B5F1E6B6B9042D312ACC /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 11E4389C05B06D6537636FCF /* OFL.txt */; };
+		1BA6D3C3222404B3B503AAF6 /* FLACMetadataReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DC3DD3C90B070F67D8B0096 /* FLACMetadataReader.swift */; };
+		1D80CBBA2878E224C741459E /* PrettifyPhoneApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E5819B8F1FC7190E5F8B7113 /* PrettifyPhoneApp.swift */; };
+		231C623AB5AAE31835877461 /* SpotifyAccountScreens.swift in Sources */ = {isa = PBXBuildFile; fileRef = 93CC7F512440A384020A62E7 /* SpotifyAccountScreens.swift */; };
+		2A52557CAF77E169F8D42492 /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = C100365F7D93795A57B6C97E /* AudioPlayer.swift */; };
+		2D99F54BD6B3E60C65C2C658 /* SyncedLyricsParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA13BF84CD96D56CFB41E17F /* SyncedLyricsParser.swift */; };
+		30C6604E89FE331CE9F7BDF0 /* MacLibraryEditStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 99B1629E64DA73531DEF73F1 /* MacLibraryEditStore.swift */; };
+		38B7A82E194A44907B54CEDF /* AudioPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = C100365F7D93795A57B6C97E /* AudioPlayer.swift */; };
+		38C2DBAFA087D0B5C76A5A22 /* SwiftUI.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3CD042E71B898A3CF8F0DFD3 /* SwiftUI.framework */; };
+		3FBD482F358A3D330095E3DC /* MacLibraryModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 88FAAC677F13785B36E047C6 /* MacLibraryModel.swift */; };
+		40E7DD17A4B6307288E863E3 /* SyncedLyricsParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA13BF84CD96D56CFB41E17F /* SyncedLyricsParser.swift */; };
+		46173DF6A7FDDC1987D4A30E /* PhoneRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F73F84F31D9A8CFB1C5F4546 /* PhoneRootView.swift */; };
+		467FC9530033EE2E63A90DEA /* SpotifyDetailViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = E94854B576B099910405AAAC /* SpotifyDetailViews.swift */; };
+		47FC2BD7B306BCE39A06938D /* AudioPlayerQueueTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D1F74838DF92ED508ABE0FC1 /* AudioPlayerQueueTests.swift */; };
+		527B9A27CBFA40666569BE05 /* FLACMetadataReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DC3DD3C90B070F67D8B0096 /* FLACMetadataReader.swift */; };
+		5570269B95C025EB4980DC42 /* MacPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF03E39C0FA5AEE6471642ED /* MacPages.swift */; };
+		5D4FF3F9997FED98356A7454 /* MacCollectionPages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 345A01405924AF1C8BAB90D1 /* MacCollectionPages.swift */; };
+		5DE6E19EFA6A04A6FA274DEF /* LibraryIndexer.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBD8DF7270CACEDCA9A3AD3C /* LibraryIndexer.swift */; };
+		5EA576B18A97F5992C7A414D /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1411A022CD225EE19A865567 /* Assets.xcassets */; };
+		5F416320E06C107F2B6F5AF7 /* SpotifyBrowseScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 701018841115091EE4AD88FF /* SpotifyBrowseScreen.swift */; };
+		63D82F7229C758A60F8E610D /* PrettifyDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 563DC294FC3F38FEA29A7802 /* PrettifyDesign.swift */; };
+		64E40113AC0509899CD2C607 /* BonjourDiscovery.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2B634D74686E86A053E44DC5 /* BonjourDiscovery.swift */; };
+		68A8338141F5B67A3FEFBEFE /* Figtree-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2D4039C5414A55340465017E /* Figtree-Variable.ttf */; };
+		693FAFC075251D4B2F8ED420 /* PrettifyCoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A4C1E673F028D6530EC7784 /* PrettifyCoreTests.swift */; };
+		71A33B838E5176B8C498F24A /* PhoneChrome.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A6A2751B70EB142F8F1BD9D /* PhoneChrome.swift */; };
+		72AEE1B1A0324B3695C2A6C9 /* MacRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C0648D32EAD145DE4ABFB07 /* MacRootView.swift */; };
+		77BE5C109334156A378757F2 /* PrettifyUITests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DF4B17F1B7D1670133A1129 /* PrettifyUITests.swift */; };
+		79BD3672599CAD60B2325EE0 /* FLACMetadataReader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8DC3DD3C90B070F67D8B0096 /* FLACMetadataReader.swift */; };
+		7B27CA9DE8AA40BFDFC6BC6F /* OFL.txt in Resources */ = {isa = PBXBuildFile; fileRef = 11E4389C05B06D6537636FCF /* OFL.txt */; };
+		7EAC6DF6CD9DAD111A574A16 /* MacDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E154818A56548B663015F4E /* MacDesign.swift */; };
+		841F3A241CE714D55F6B3831 /* AudioFileSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DEBB0EDE127E33F242FFFCE /* AudioFileSupport.swift */; };
+		89C13E49599ADCB42043F7DE /* SpotifyLibraryScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8A8BF6D8F295419DDA22626C /* SpotifyLibraryScreen.swift */; };
+		92458195BBE70B228E126CC8 /* LibraryIndexer.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBD8DF7270CACEDCA9A3AD3C /* LibraryIndexer.swift */; };
+		92E9E016452FD4508E7F543D /* PrettifyMacApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 416B386072F0FC617509F8B3 /* PrettifyMacApp.swift */; };
+		99E28D58826F650B35B83C2A /* Figtree-Variable.ttf in Resources */ = {isa = PBXBuildFile; fileRef = 2D4039C5414A55340465017E /* Figtree-Variable.ttf */; };
+		9E336A95D0EF3145F14F90D4 /* DomainModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86408D81CE75C4F04634FE05 /* DomainModels.swift */; };
+		9FE70A92CDF20FABCFEE1FFF /* MacInterfaceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB6FA8DC84194C6FF7565CEC /* MacInterfaceTests.swift */; };
+		A1FF8B1BE84D1A2620531812 /* MacSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 493D85820FB6D698DAD46957 /* MacSettingsView.swift */; };
+		A48A2BC3AC6EFEFE46FE28BA /* PhoneAppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A39C50CDD6E03608EC288A21 /* PhoneAppModel.swift */; };
+		A49933DE89EEF4319637AACA /* LibraryServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2BF36388E2EA09C0F3CDBB6E /* LibraryServer.swift */; };
+		AAC7B49CAAC4B510D3119CC8 /* AudioFileSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DEBB0EDE127E33F242FFFCE /* AudioFileSupport.swift */; };
+		AF3FA9DB2EC93164EF944E8C /* AudioPlayerRecoveryTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 005AE1FE3B1EFFA6BBEADFCA /* AudioPlayerRecoveryTests.swift */; };
+		B345BA967157B2578EF13CEE /* MacSnapshotTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 386F983BB9008C1794815EFB /* MacSnapshotTests.swift */; };
+		B77DE7F7EAB2D3D0AB68E58F /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1411A022CD225EE19A865567 /* Assets.xcassets */; };
+		B7B1AB5E9608EAAAECC360B8 /* README.txt in Resources */ = {isa = PBXBuildFile; fileRef = A1D12639A512080EBE6A751B /* README.txt */; };
+		C40E8930DEC31CADB202EB16 /* SpotifySearchIndex.swift in Sources */ = {isa = PBXBuildFile; fileRef = BAAA436C962F1B911F4F5845 /* SpotifySearchIndex.swift */; };
+		C4C8AC7FE7182525A16BBB8E /* PrettifyDesign.swift in Sources */ = {isa = PBXBuildFile; fileRef = 563DC294FC3F38FEA29A7802 /* PrettifyDesign.swift */; };
+		C4C9DAE56CC7CAEA00F6B318 /* DomainModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86408D81CE75C4F04634FE05 /* DomainModels.swift */; };
+		C881776DAB0101C5BA6E1899 /* DomainModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86408D81CE75C4F04634FE05 /* DomainModels.swift */; };
+		D2682817FED8101C9266B539 /* SyncedLyricsParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = BA13BF84CD96D56CFB41E17F /* SyncedLyricsParser.swift */; };
+		D8DF451EBF804CF0B1ECF058 /* MacEditors.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7F2D70AA091B005F1BFBFF37 /* MacEditors.swift */; };
+		E981B6AAED9BDD47AC31BF73 /* AudioFileSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6DEBB0EDE127E33F242FFFCE /* AudioFileSupport.swift */; };
+		E9A1DC6F3E704E667637D4F3 /* SpotifyHomeScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 78B5D412BD2199141E0E2CF9 /* SpotifyHomeScreen.swift */; };
+		EEFC4D06EA300D8998F9905B /* PlayerViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1BA6614E6686FB2890B3F64C /* PlayerViews.swift */; };
+		F1BB0E562ABB99D6E153304A /* PhoneCommonViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = 434D1BF04741C2DE132D9756 /* PhoneCommonViews.swift */; };
+		F243A05C203D8B6A4C1599D6 /* LibraryIndexer.swift in Sources */ = {isa = PBXBuildFile; fileRef = DBD8DF7270CACEDCA9A3AD3C /* LibraryIndexer.swift */; };
+		F5114D11453798A93D242FF7 /* README.txt in Resources */ = {isa = PBXBuildFile; fileRef = A1D12639A512080EBE6A751B /* README.txt */; };
+		FBEBC4F59D9D7CCD0BAC4933 /* MacBrowsePages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26130F1D3A67A3EC37260605 /* MacBrowsePages.swift */; };
+		FE4E3E42EBB3C14A67F43FF4 /* SpotifyRedesignViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE126EB9980999D6378B74FB /* SpotifyRedesignViews.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		36C63126BDF1A69E0A6039D8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8DDEADB1B2AA2303D63E588A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A557D0DD4050F3894A8E1058;
+			remoteInfo = "prettify-macOS";
+		};
+		D67069D472117B6937366D82 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8DDEADB1B2AA2303D63E588A /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 08F0233E03EC162236945B46;
+			remoteInfo = "prettify-iOS";
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		005AE1FE3B1EFFA6BBEADFCA /* AudioPlayerRecoveryTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayerRecoveryTests.swift; sourceTree = "<group>"; };
+		11E4389C05B06D6537636FCF /* OFL.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = OFL.txt; sourceTree = "<group>"; };
+		1411A022CD225EE19A865567 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		1BA6614E6686FB2890B3F64C /* PlayerViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerViews.swift; sourceTree = "<group>"; };
+		26130F1D3A67A3EC37260605 /* MacBrowsePages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacBrowsePages.swift; sourceTree = "<group>"; };
+		2B634D74686E86A053E44DC5 /* BonjourDiscovery.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BonjourDiscovery.swift; sourceTree = "<group>"; };
+		2BF36388E2EA09C0F3CDBB6E /* LibraryServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryServer.swift; sourceTree = "<group>"; };
+		2D4039C5414A55340465017E /* Figtree-Variable.ttf */ = {isa = PBXFileReference; lastKnownFileType = file; path = "Figtree-Variable.ttf"; sourceTree = "<group>"; };
+		345A01405924AF1C8BAB90D1 /* MacCollectionPages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacCollectionPages.swift; sourceTree = "<group>"; };
+		386F983BB9008C1794815EFB /* MacSnapshotTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacSnapshotTests.swift; sourceTree = "<group>"; };
+		3CD042E71B898A3CF8F0DFD3 /* SwiftUI.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = SwiftUI.framework; path = System/Library/Frameworks/SwiftUI.framework; sourceTree = SDKROOT; };
+		416B386072F0FC617509F8B3 /* PrettifyMacApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrettifyMacApp.swift; sourceTree = "<group>"; };
+		434D1BF04741C2DE132D9756 /* PhoneCommonViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneCommonViews.swift; sourceTree = "<group>"; };
+		493D85820FB6D698DAD46957 /* MacSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacSettingsView.swift; sourceTree = "<group>"; };
+		4A4C1E673F028D6530EC7784 /* PrettifyCoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrettifyCoreTests.swift; sourceTree = "<group>"; };
+		563DC294FC3F38FEA29A7802 /* PrettifyDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrettifyDesign.swift; sourceTree = "<group>"; };
+		5DF4B17F1B7D1670133A1129 /* PrettifyUITests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrettifyUITests.swift; sourceTree = "<group>"; };
+		5EF3D25BD42584921A517FEF /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		606A80A66B76B8D87A40617A /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = Info.plist; sourceTree = "<group>"; };
+		6DEBB0EDE127E33F242FFFCE /* AudioFileSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioFileSupport.swift; sourceTree = "<group>"; };
+		701018841115091EE4AD88FF /* SpotifyBrowseScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyBrowseScreen.swift; sourceTree = "<group>"; };
+		78B5D412BD2199141E0E2CF9 /* SpotifyHomeScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyHomeScreen.swift; sourceTree = "<group>"; };
+		7A6A2751B70EB142F8F1BD9D /* PhoneChrome.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneChrome.swift; sourceTree = "<group>"; };
+		7E154818A56548B663015F4E /* MacDesign.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacDesign.swift; sourceTree = "<group>"; };
+		7F2D70AA091B005F1BFBFF37 /* MacEditors.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacEditors.swift; sourceTree = "<group>"; };
+		86408D81CE75C4F04634FE05 /* DomainModels.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DomainModels.swift; sourceTree = "<group>"; };
+		88FAAC677F13785B36E047C6 /* MacLibraryModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacLibraryModel.swift; sourceTree = "<group>"; };
+		8A8BF6D8F295419DDA22626C /* SpotifyLibraryScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyLibraryScreen.swift; sourceTree = "<group>"; };
+		8DC3DD3C90B070F67D8B0096 /* FLACMetadataReader.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FLACMetadataReader.swift; sourceTree = "<group>"; };
+		93CC7F512440A384020A62E7 /* SpotifyAccountScreens.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyAccountScreens.swift; sourceTree = "<group>"; };
+		96B2EBE743F8D78A3DB3A5B3 /* prettifyPlaybackTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = prettifyPlaybackTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		99B1629E64DA73531DEF73F1 /* MacLibraryEditStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacLibraryEditStore.swift; sourceTree = "<group>"; };
+		9C0648D32EAD145DE4ABFB07 /* MacRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacRootView.swift; sourceTree = "<group>"; };
+		A1D12639A512080EBE6A751B /* README.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = README.txt; sourceTree = "<group>"; };
+		A2155BC72C2E9CD5D808B1C0 /* prettify-iOS.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = "prettify-iOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		A39C50CDD6E03608EC288A21 /* PhoneAppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneAppModel.swift; sourceTree = "<group>"; };
+		AF03E39C0FA5AEE6471642ED /* MacPages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacPages.swift; sourceTree = "<group>"; };
+		BA13BF84CD96D56CFB41E17F /* SyncedLyricsParser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SyncedLyricsParser.swift; sourceTree = "<group>"; };
+		BAAA436C962F1B911F4F5845 /* SpotifySearchIndex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifySearchIndex.swift; sourceTree = "<group>"; };
+		C100365F7D93795A57B6C97E /* AudioPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayer.swift; sourceTree = "<group>"; };
+		D1F74838DF92ED508ABE0FC1 /* AudioPlayerQueueTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayerQueueTests.swift; sourceTree = "<group>"; };
+		DBD8DF7270CACEDCA9A3AD3C /* LibraryIndexer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryIndexer.swift; sourceTree = "<group>"; };
+		E5819B8F1FC7190E5F8B7113 /* PrettifyPhoneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrettifyPhoneApp.swift; sourceTree = "<group>"; };
+		E7B6E95C6D2A1C8DD4592C50 /* prettifyUITests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = prettifyUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		E94854B576B099910405AAAC /* SpotifyDetailViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyDetailViews.swift; sourceTree = "<group>"; };
+		EB6FA8DC84194C6FF7565CEC /* MacInterfaceTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MacInterfaceTests.swift; sourceTree = "<group>"; };
+		EE126EB9980999D6378B74FB /* SpotifyRedesignViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpotifyRedesignViews.swift; sourceTree = "<group>"; };
+		F4B96047C28A88658F18E626 /* prettifyTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = prettifyTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		F73F84F31D9A8CFB1C5F4546 /* PhoneRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PhoneRootView.swift; sourceTree = "<group>"; };
+		FA3CFACC17746859406C9E4E /* prettify-macOS.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "prettify-macOS.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		28D71AEB428E8CD4C67F675C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				38C2DBAFA087D0B5C76A5A22 /* SwiftUI.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		01D57881DF539E0E7A08D676 /* SharedTests */ = {
+			isa = PBXGroup;
+			children = (
+				EB6FA8DC84194C6FF7565CEC /* MacInterfaceTests.swift */,
+				386F983BB9008C1794815EFB /* MacSnapshotTests.swift */,
+				4A4C1E673F028D6530EC7784 /* PrettifyCoreTests.swift */,
+			);
+			path = SharedTests;
+			sourceTree = "<group>";
+		};
+		2A5F0FE250CA739EC51767AF /* macOS */ = {
+			isa = PBXGroup;
+			children = (
+				606A80A66B76B8D87A40617A /* Info.plist */,
+				2BF36388E2EA09C0F3CDBB6E /* LibraryServer.swift */,
+				26130F1D3A67A3EC37260605 /* MacBrowsePages.swift */,
+				345A01405924AF1C8BAB90D1 /* MacCollectionPages.swift */,
+				7E154818A56548B663015F4E /* MacDesign.swift */,
+				7F2D70AA091B005F1BFBFF37 /* MacEditors.swift */,
+				99B1629E64DA73531DEF73F1 /* MacLibraryEditStore.swift */,
+				88FAAC677F13785B36E047C6 /* MacLibraryModel.swift */,
+				AF03E39C0FA5AEE6471642ED /* MacPages.swift */,
+				9C0648D32EAD145DE4ABFB07 /* MacRootView.swift */,
+				493D85820FB6D698DAD46957 /* MacSettingsView.swift */,
+				416B386072F0FC617509F8B3 /* PrettifyMacApp.swift */,
+			);
+			path = macOS;
+			sourceTree = "<group>";
+		};
+		42F6010F34103556D149E1A9 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				52EAC5D67D535DACAB8F93DB /* iOS */,
+				2A5F0FE250CA739EC51767AF /* macOS */,
+				5EE87E02819A0557B77EC4B4 /* Resources */,
+				6E09BEBFE96A20C55239F147 /* Shared */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		52EAC5D67D535DACAB8F93DB /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				C100365F7D93795A57B6C97E /* AudioPlayer.swift */,
+				2B634D74686E86A053E44DC5 /* BonjourDiscovery.swift */,
+				5EF3D25BD42584921A517FEF /* Info.plist */,
+				A39C50CDD6E03608EC288A21 /* PhoneAppModel.swift */,
+				7A6A2751B70EB142F8F1BD9D /* PhoneChrome.swift */,
+				434D1BF04741C2DE132D9756 /* PhoneCommonViews.swift */,
+				F73F84F31D9A8CFB1C5F4546 /* PhoneRootView.swift */,
+				1BA6614E6686FB2890B3F64C /* PlayerViews.swift */,
+				E5819B8F1FC7190E5F8B7113 /* PrettifyPhoneApp.swift */,
+				93CC7F512440A384020A62E7 /* SpotifyAccountScreens.swift */,
+				701018841115091EE4AD88FF /* SpotifyBrowseScreen.swift */,
+				E94854B576B099910405AAAC /* SpotifyDetailViews.swift */,
+				78B5D412BD2199141E0E2CF9 /* SpotifyHomeScreen.swift */,
+				8A8BF6D8F295419DDA22626C /* SpotifyLibraryScreen.swift */,
+				EE126EB9980999D6378B74FB /* SpotifyRedesignViews.swift */,
+				BAAA436C962F1B911F4F5845 /* SpotifySearchIndex.swift */,
+			);
+			path = iOS;
+			sourceTree = "<group>";
+		};
+		5EE87E02819A0557B77EC4B4 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				1411A022CD225EE19A865567 /* Assets.xcassets */,
+				A1D12639A512080EBE6A751B /* README.txt */,
+				E68A5D67622E45490BD3D95F /* Fonts */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		6516FE49B7C08C3B2AB6F184 /* Tests */ = {
+			isa = PBXGroup;
+			children = (
+				819B6D5E4CD2744A44332708 /* PlaybackTests */,
+				01D57881DF539E0E7A08D676 /* SharedTests */,
+				A979685A171B04EB65017B02 /* UITests */,
+			);
+			path = Tests;
+			sourceTree = "<group>";
+		};
+		6E09BEBFE96A20C55239F147 /* Shared */ = {
+			isa = PBXGroup;
+			children = (
+				6DEBB0EDE127E33F242FFFCE /* AudioFileSupport.swift */,
+				86408D81CE75C4F04634FE05 /* DomainModels.swift */,
+				8DC3DD3C90B070F67D8B0096 /* FLACMetadataReader.swift */,
+				DBD8DF7270CACEDCA9A3AD3C /* LibraryIndexer.swift */,
+				563DC294FC3F38FEA29A7802 /* PrettifyDesign.swift */,
+				BA13BF84CD96D56CFB41E17F /* SyncedLyricsParser.swift */,
+			);
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		7619B095A8CFDEACD7B7311F /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3CD042E71B898A3CF8F0DFD3 /* SwiftUI.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		819B6D5E4CD2744A44332708 /* PlaybackTests */ = {
+			isa = PBXGroup;
+			children = (
+				D1F74838DF92ED508ABE0FC1 /* AudioPlayerQueueTests.swift */,
+				005AE1FE3B1EFFA6BBEADFCA /* AudioPlayerRecoveryTests.swift */,
+			);
+			path = PlaybackTests;
+			sourceTree = "<group>";
+		};
+		A979685A171B04EB65017B02 /* UITests */ = {
+			isa = PBXGroup;
+			children = (
+				5DF4B17F1B7D1670133A1129 /* PrettifyUITests.swift */,
+			);
+			path = UITests;
+			sourceTree = "<group>";
+		};
+		D2317C10694290F6C5801E0B /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A2155BC72C2E9CD5D808B1C0 /* prettify-iOS.app */,
+				FA3CFACC17746859406C9E4E /* prettify-macOS.app */,
+				96B2EBE743F8D78A3DB3A5B3 /* prettifyPlaybackTests.xctest */,
+				F4B96047C28A88658F18E626 /* prettifyTests.xctest */,
+				E7B6E95C6D2A1C8DD4592C50 /* prettifyUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E5FD851B21D67DE229F76B32 = {
+			isa = PBXGroup;
+			children = (
+				42F6010F34103556D149E1A9 /* App */,
+				6516FE49B7C08C3B2AB6F184 /* Tests */,
+				7619B095A8CFDEACD7B7311F /* Frameworks */,
+				D2317C10694290F6C5801E0B /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E68A5D67622E45490BD3D95F /* Fonts */ = {
+			isa = PBXGroup;
+			children = (
+				2D4039C5414A55340465017E /* Figtree-Variable.ttf */,
+				11E4389C05B06D6537636FCF /* OFL.txt */,
+			);
+			path = Fonts;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		08F0233E03EC162236945B46 /* prettify-iOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C432E7180315483D0808CEF5 /* Build configuration list for PBXNativeTarget "prettify-iOS" */;
+			buildPhases = (
+				1439DBAD082534A387BA63E9 /* Sources */,
+				7CEBA0ED80629C4642139524 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "prettify-iOS";
+			packageProductDependencies = (
+			);
+			productName = "prettify-iOS";
+			productReference = A2155BC72C2E9CD5D808B1C0 /* prettify-iOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		643631E38317C9218C56F1A9 /* prettifyTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 859A6A6DF7D0421BEC9C6AD2 /* Build configuration list for PBXNativeTarget "prettifyTests" */;
+			buildPhases = (
+				16A4EBE247F7D7E409307DDD /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				35EF3354741A458C09CBE05E /* PBXTargetDependency */,
+			);
+			name = prettifyTests;
+			packageProductDependencies = (
+			);
+			productName = prettifyTests;
+			productReference = F4B96047C28A88658F18E626 /* prettifyTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		A557D0DD4050F3894A8E1058 /* prettify-macOS */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4C1DFEA43409308E8DE675DC /* Build configuration list for PBXNativeTarget "prettify-macOS" */;
+			buildPhases = (
+				EE3D0A13E2C0446C46F82F38 /* Sources */,
+				6963C74ED4FDBBF6153DFB1D /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = "prettify-macOS";
+			packageProductDependencies = (
+			);
+			productName = "prettify-macOS";
+			productReference = FA3CFACC17746859406C9E4E /* prettify-macOS.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C6CB1FC53442689CFE35C89F /* prettifyPlaybackTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A4D01868DCB3FD91D8D422D1 /* Build configuration list for PBXNativeTarget "prettifyPlaybackTests" */;
+			buildPhases = (
+				3304C0938DC4C0530F60B07A /* Sources */,
+				28D71AEB428E8CD4C67F675C /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = prettifyPlaybackTests;
+			packageProductDependencies = (
+			);
+			productName = prettifyPlaybackTests;
+			productReference = 96B2EBE743F8D78A3DB3A5B3 /* prettifyPlaybackTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		FC156E7B09B3580F715B97EB /* prettifyUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 82EB01616A04724F7874FEF8 /* Build configuration list for PBXNativeTarget "prettifyUITests" */;
+			buildPhases = (
+				46130613190F03E9C54F6EA0 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				B589EF5C14FDC0AF4934BC5B /* PBXTargetDependency */,
+			);
+			name = prettifyUITests;
+			packageProductDependencies = (
+			);
+			productName = prettifyUITests;
+			productReference = E7B6E95C6D2A1C8DD4592C50 /* prettifyUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8DDEADB1B2AA2303D63E588A /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					08F0233E03EC162236945B46 = {
+						DevelopmentTeam = 4MP3889HT2;
+						ProvisioningStyle = Automatic;
+					};
+					643631E38317C9218C56F1A9 = {
+						DevelopmentTeam = 4MP3889HT2;
+						ProvisioningStyle = Automatic;
+					};
+					A557D0DD4050F3894A8E1058 = {
+						DevelopmentTeam = 4MP3889HT2;
+						ProvisioningStyle = Automatic;
+					};
+					C6CB1FC53442689CFE35C89F = {
+						DevelopmentTeam = 4MP3889HT2;
+						ProvisioningStyle = Automatic;
+					};
+					FC156E7B09B3580F715B97EB = {
+						DevelopmentTeam = 4MP3889HT2;
+						ProvisioningStyle = Automatic;
+						TestTargetID = 08F0233E03EC162236945B46;
+					};
+				};
+			};
+			buildConfigurationList = 10A7686C4C3BF99C8E1FB168 /* Build configuration list for PBXProject "prettify" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = E5FD851B21D67DE229F76B32;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D2317C10694290F6C5801E0B /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				08F0233E03EC162236945B46 /* prettify-iOS */,
+				A557D0DD4050F3894A8E1058 /* prettify-macOS */,
+				643631E38317C9218C56F1A9 /* prettifyTests */,
+				C6CB1FC53442689CFE35C89F /* prettifyPlaybackTests */,
+				FC156E7B09B3580F715B97EB /* prettifyUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6963C74ED4FDBBF6153DFB1D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5EA576B18A97F5992C7A414D /* Assets.xcassets in Resources */,
+				68A8338141F5B67A3FEFBEFE /* Figtree-Variable.ttf in Resources */,
+				18D2B5F1E6B6B9042D312ACC /* OFL.txt in Resources */,
+				B7B1AB5E9608EAAAECC360B8 /* README.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		7CEBA0ED80629C4642139524 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				B77DE7F7EAB2D3D0AB68E58F /* Assets.xcassets in Resources */,
+				99E28D58826F650B35B83C2A /* Figtree-Variable.ttf in Resources */,
+				7B27CA9DE8AA40BFDFC6BC6F /* OFL.txt in Resources */,
+				F5114D11453798A93D242FF7 /* README.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		1439DBAD082534A387BA63E9 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				841F3A241CE714D55F6B3831 /* AudioFileSupport.swift in Sources */,
+				38B7A82E194A44907B54CEDF /* AudioPlayer.swift in Sources */,
+				64E40113AC0509899CD2C607 /* BonjourDiscovery.swift in Sources */,
+				9E336A95D0EF3145F14F90D4 /* DomainModels.swift in Sources */,
+				1BA6D3C3222404B3B503AAF6 /* FLACMetadataReader.swift in Sources */,
+				92458195BBE70B228E126CC8 /* LibraryIndexer.swift in Sources */,
+				A48A2BC3AC6EFEFE46FE28BA /* PhoneAppModel.swift in Sources */,
+				71A33B838E5176B8C498F24A /* PhoneChrome.swift in Sources */,
+				F1BB0E562ABB99D6E153304A /* PhoneCommonViews.swift in Sources */,
+				46173DF6A7FDDC1987D4A30E /* PhoneRootView.swift in Sources */,
+				EEFC4D06EA300D8998F9905B /* PlayerViews.swift in Sources */,
+				C4C8AC7FE7182525A16BBB8E /* PrettifyDesign.swift in Sources */,
+				1D80CBBA2878E224C741459E /* PrettifyPhoneApp.swift in Sources */,
+				231C623AB5AAE31835877461 /* SpotifyAccountScreens.swift in Sources */,
+				5F416320E06C107F2B6F5AF7 /* SpotifyBrowseScreen.swift in Sources */,
+				467FC9530033EE2E63A90DEA /* SpotifyDetailViews.swift in Sources */,
+				E9A1DC6F3E704E667637D4F3 /* SpotifyHomeScreen.swift in Sources */,
+				89C13E49599ADCB42043F7DE /* SpotifyLibraryScreen.swift in Sources */,
+				FE4E3E42EBB3C14A67F43FF4 /* SpotifyRedesignViews.swift in Sources */,
+				C40E8930DEC31CADB202EB16 /* SpotifySearchIndex.swift in Sources */,
+				2D99F54BD6B3E60C65C2C658 /* SyncedLyricsParser.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		16A4EBE247F7D7E409307DDD /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9FE70A92CDF20FABCFEE1FFF /* MacInterfaceTests.swift in Sources */,
+				B345BA967157B2578EF13CEE /* MacSnapshotTests.swift in Sources */,
+				693FAFC075251D4B2F8ED420 /* PrettifyCoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3304C0938DC4C0530F60B07A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AAC7B49CAAC4B510D3119CC8 /* AudioFileSupport.swift in Sources */,
+				2A52557CAF77E169F8D42492 /* AudioPlayer.swift in Sources */,
+				47FC2BD7B306BCE39A06938D /* AudioPlayerQueueTests.swift in Sources */,
+				AF3FA9DB2EC93164EF944E8C /* AudioPlayerRecoveryTests.swift in Sources */,
+				C4C9DAE56CC7CAEA00F6B318 /* DomainModels.swift in Sources */,
+				79BD3672599CAD60B2325EE0 /* FLACMetadataReader.swift in Sources */,
+				F243A05C203D8B6A4C1599D6 /* LibraryIndexer.swift in Sources */,
+				D2682817FED8101C9266B539 /* SyncedLyricsParser.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		46130613190F03E9C54F6EA0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				77BE5C109334156A378757F2 /* PrettifyUITests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE3D0A13E2C0446C46F82F38 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E981B6AAED9BDD47AC31BF73 /* AudioFileSupport.swift in Sources */,
+				C881776DAB0101C5BA6E1899 /* DomainModels.swift in Sources */,
+				527B9A27CBFA40666569BE05 /* FLACMetadataReader.swift in Sources */,
+				5DE6E19EFA6A04A6FA274DEF /* LibraryIndexer.swift in Sources */,
+				A49933DE89EEF4319637AACA /* LibraryServer.swift in Sources */,
+				FBEBC4F59D9D7CCD0BAC4933 /* MacBrowsePages.swift in Sources */,
+				5D4FF3F9997FED98356A7454 /* MacCollectionPages.swift in Sources */,
+				7EAC6DF6CD9DAD111A574A16 /* MacDesign.swift in Sources */,
+				D8DF451EBF804CF0B1ECF058 /* MacEditors.swift in Sources */,
+				30C6604E89FE331CE9F7BDF0 /* MacLibraryEditStore.swift in Sources */,
+				3FBD482F358A3D330095E3DC /* MacLibraryModel.swift in Sources */,
+				5570269B95C025EB4980DC42 /* MacPages.swift in Sources */,
+				72AEE1B1A0324B3695C2A6C9 /* MacRootView.swift in Sources */,
+				A1FF8B1BE84D1A2620531812 /* MacSettingsView.swift in Sources */,
+				63D82F7229C758A60F8E610D /* PrettifyDesign.swift in Sources */,
+				92E9E016452FD4508E7F543D /* PrettifyMacApp.swift in Sources */,
+				40E7DD17A4B6307288E863E3 /* SyncedLyricsParser.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		35EF3354741A458C09CBE05E /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A557D0DD4050F3894A8E1058 /* prettify-macOS */;
+			targetProxy = 36C63126BDF1A69E0A6039D8 /* PBXContainerItemProxy */;
+		};
+		B589EF5C14FDC0AF4934BC5B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 08F0233E03EC162236945B46 /* prettify-iOS */;
+			targetProxy = D67069D472117B6937366D82 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		088010F56EA44E6CF1A1EAF0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = App/macOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.prettify.macos;
+				PRODUCT_NAME = prettify;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		2E09A540F588808A8101CEA9 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/iOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.prettify.ios;
+				PRODUCT_NAME = prettify;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		33FDB3D47D6C7598E7F8EF96 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.prettify.playback-tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		468511B8635F34BC2BDF0856 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 7;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 4MP3889HT2;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 0.1.6;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		60D91A5E7B51D91027F42ADE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "dev.prettify.playback-tests";
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		7098E07479D555C99CF5A818 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.prettify.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/prettify.app/Contents/MacOS/prettify";
+			};
+			name = Debug;
+		};
+		75520FE6F2D04874E9630C6C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				INFOPLIST_FILE = App/iOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.prettify.ios;
+				PRODUCT_NAME = prettify;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		8F1A98448E67BA2DDA13102D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.prettify.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "prettify-iOS";
+			};
+			name = Debug;
+		};
+		9A19BB5DAAC18CDC8B32AE75 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = 7;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 4MP3889HT2;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MACOSX_DEPLOYMENT_TARGET = 15.0;
+				MARKETING_VERSION = 0.1.6;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		9D15D99579C8DFF173F2A95D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.prettify.uitests;
+				SDKROOT = iphoneos;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = "prettify-iOS";
+			};
+			name = Release;
+		};
+		ABD9B1CB18782B1E12152646 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				COMBINE_HIDPI_IMAGES = YES;
+				ENABLE_HARDENED_RUNTIME = NO;
+				INFOPLIST_FILE = App/macOS/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.prettify.macos;
+				PRODUCT_NAME = prettify;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		DD9CE2498CE1D7494265F705 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+					"@loader_path/../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = dev.prettify.tests;
+				SDKROOT = macosx;
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/prettify.app/Contents/MacOS/prettify";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		10A7686C4C3BF99C8E1FB168 /* Build configuration list for PBXProject "prettify" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				468511B8635F34BC2BDF0856 /* Debug */,
+				9A19BB5DAAC18CDC8B32AE75 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		4C1DFEA43409308E8DE675DC /* Build configuration list for PBXNativeTarget "prettify-macOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				ABD9B1CB18782B1E12152646 /* Debug */,
+				088010F56EA44E6CF1A1EAF0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		82EB01616A04724F7874FEF8 /* Build configuration list for PBXNativeTarget "prettifyUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8F1A98448E67BA2DDA13102D /* Debug */,
+				9D15D99579C8DFF173F2A95D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		859A6A6DF7D0421BEC9C6AD2 /* Build configuration list for PBXNativeTarget "prettifyTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				7098E07479D555C99CF5A818 /* Debug */,
+				DD9CE2498CE1D7494265F705 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		A4D01868DCB3FD91D8D422D1 /* Build configuration list for PBXNativeTarget "prettifyPlaybackTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				33FDB3D47D6C7598E7F8EF96 /* Debug */,
+				60D91A5E7B51D91027F42ADE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		C432E7180315483D0808CEF5 /* Build configuration list for PBXNativeTarget "prettify-iOS" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2E09A540F588808A8101CEA9 /* Debug */,
+				75520FE6F2D04874E9630C6C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 8DDEADB1B2AA2303D63E588A /* Project object */;
+}

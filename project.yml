@@ -1,0 +1,140 @@
+name: prettify
+options:
+  bundleIdPrefix: dev.prettify
+  deploymentTarget:
+    iOS: "18.0"
+    macOS: "15.0"
+  xcodeVersion: "27.0"
+  createIntermediateGroups: true
+settings:
+  base:
+    SWIFT_VERSION: "5.0"
+    DEVELOPMENT_TEAM: 4MP3889HT2
+    CODE_SIGN_STYLE: Automatic
+    MARKETING_VERSION: "0.1.6"
+    CURRENT_PROJECT_VERSION: "7"
+    ENABLE_USER_SCRIPT_SANDBOXING: YES
+targets:
+  prettify-iOS:
+    type: application
+    platform: iOS
+    sources:
+      - path: App/Shared
+      - path: App/iOS
+      - path: App/Resources
+        buildPhase: resources
+    info:
+      path: App/iOS/Info.plist
+      properties:
+        NSAppTransportSecurity:
+          NSAllowsLocalNetworking: true
+        NSBonjourServices:
+          - _prettify._tcp
+        NSLocalNetworkUsageDescription: prettify connects to your music library on this Mac over your local network.
+        UIBackgroundModes:
+          - audio
+        UILaunchScreen: {}
+        UIAppFonts:
+          - Figtree-Variable.ttf
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.prettify.ios
+        PRODUCT_NAME: prettify
+        TARGETED_DEVICE_FAMILY: "1"
+        SUPPORTS_MACCATALYST: NO
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+  prettify-macOS:
+    type: application
+    platform: macOS
+    sources:
+      - path: App/Shared
+      - path: App/macOS
+      - path: App/Resources
+        buildPhase: resources
+    info:
+      path: App/macOS/Info.plist
+      properties:
+        ATSApplicationFontsPath: .
+    settings:
+      base:
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        PRODUCT_BUNDLE_IDENTIFIER: dev.prettify.macos
+        PRODUCT_NAME: prettify
+        CODE_SIGN_IDENTITY: "-"
+        ENABLE_HARDENED_RUNTIME: NO
+  prettifyTests:
+    type: bundle.unit-test
+    platform: macOS
+    sources:
+      - path: Tests/SharedTests
+    dependencies:
+      - target: prettify-macOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.prettify.tests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_HOST: "$(BUILT_PRODUCTS_DIR)/prettify.app/Contents/MacOS/prettify"
+        BUNDLE_LOADER: "$(TEST_HOST)"
+  # Drives the real AVAudioEngine, so it has to run on an iOS simulator rather
+  # than alongside the macOS logic tests.
+  prettifyPlaybackTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - path: App/Shared
+        excludes:
+          - PrettifyDesign.swift
+      - path: App/iOS/AudioPlayer.swift
+      - path: Tests/PlaybackTests
+    dependencies:
+      # AudioPlayer reorders its queue with SwiftUI's IndexSet collection helpers.
+      - sdk: SwiftUI.framework
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.prettify.playback-tests
+        GENERATE_INFOPLIST_FILE: YES
+  # Drives the real app: needs a library on the simulator (see README → Tests).
+  prettifyUITests:
+    type: bundle.ui-testing
+    platform: iOS
+    sources:
+      - path: Tests/UITests
+    dependencies:
+      - target: prettify-iOS
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: dev.prettify.uitests
+        GENERATE_INFOPLIST_FILE: YES
+        TEST_TARGET_NAME: prettify-iOS
+schemes:
+  prettify-iOS:
+    build:
+      targets:
+        prettify-iOS: all
+        prettifyPlaybackTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - prettifyPlaybackTests
+  prettify-iOS-UITests:
+    build:
+      targets:
+        prettify-iOS: all
+        prettifyUITests: [test]
+    test:
+      config: Debug
+      targets:
+        - prettifyUITests
+  prettify-macOS:
+    build:
+      targets:
+        prettify-macOS: all
+        prettifyTests: [test]
+    run:
+      config: Debug
+    test:
+      config: Debug
+      targets:
+        - prettifyTests
